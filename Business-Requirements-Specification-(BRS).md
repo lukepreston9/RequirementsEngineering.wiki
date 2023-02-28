@@ -7,6 +7,9 @@ This documentation is for a website that sells paid advertising services. The pu
 # Key Resources
 - SWEBOK Ch. 1 Section 5.1
 - Citation: Agile Alliance. (2001). Manifesto for Agile Software Development.
+- ISO/IEC 29148:2018 Software and systems engineering
+- "Software Requirements Engineering" by Richard H. Thayer and Merlin Dorfman
+- ISO/IEC/IEEE 15288:2015 Systems and software engineering
 
 # Introduction
 
@@ -44,7 +47,7 @@ The website may also offer additional services such as ad campaign management, a
 * Users: The users of the website, including those who see the ads created by the website's advertisers, are another important stakeholder group.
 
 # 2. References 
-The following resources were used to create this GitHub documentation:
+Wire Frame Figures ...
 
 # 3. Business management requirements
 
@@ -127,6 +130,8 @@ Our preliminary retirement concept is to provide our employees with a comprehens
 * Conversion rate: The percentage of website visitors who complete a desired action, such as making a purchase or filling out a form.
 * Impressions: The number of times an ad is displayed to a user.
 * Retargeting: A marketing strategy that targets users who have previously interacted with a website or ad.
+
+# Wire Frame
 
 # Business elicitation questions
 - What is your current advertising budget and how do you allocate it?
