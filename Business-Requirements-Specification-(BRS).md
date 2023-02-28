@@ -1,126 +1,136 @@
-Title: Business Requirements Specification for Paid Ad Agency
-Revision Notice: Version 1.0, June 2023, Approved by Luke Preston
+Luke Preston
+CEN 3073, Spring 2023 Prof. Greenwell
 
-Table of Contents
-1. Introduction
-2. References
-3. Business Management Requirements
-4. Business Operational Requirements
-5. Preliminary Operational Concept of Proposed System
-6. Other Preliminary Life-Cycle Concepts
-7. Project Constraints
-8. Appendix
+# Description
+This documentation is for a website that sells paid advertising services. The purpose of this website is to help businesses promote their products or services through online advertising. Paid advertising services can include search engine marketing, social media advertising, display advertising, and more. This GitHub documentation will provide an overview of the website's business scope, definitions, major stakeholders, and other important information.
 
-List of Figures
-None
+# Key Resources
+- SWEBOK Ch. 1 Section 5.1
+- Citation: Agile Alliance. (2001). Manifesto for Agile Software Development.
 
-List of Tables
-None
+# Introduction
 
-Definitions:
-Advertising: The process of marketing a product or service to potential customers.
-Media Buying: The process of purchasing advertising space in various types of media, such as radio, television, print, and digital.
-Campaign Planning: The process of developing an advertising campaign that meets the goals and objectives of a client. 
-Creative Services: The process of developing creative assets such as advertisements, logos, and graphics.
-Performance Analysis: The process of measuring the effectiveness of an advertising campaign.
+## 1.1 Business Purpose
+The business purpose of the website is to provide paid advertising services to businesses of all sizes. The website offers a range of advertising options, including search engine marketing, social media advertising, display advertising, and video advertising, to help businesses promote their products or services online and increase their online visibility.
 
+## 1.2 Business Scope
+The business scope of the website is to provide paid advertising services to businesses of all sizes. The website offers a variety of advertising options, including search engine marketing, social media advertising, display advertising, and video advertising.
 
-References: 
-Advertising and Promotion: An Integrated Marketing Communications Perspective, 10th Edition by George E. Belch and Michael A. Belch
-Advertising Strategy: A Guide to Marketing Communication, 4th Edition by William M. Weilbacher
-The Advertising Process by John Philip Jones
+The website's services are available to businesses in various industries and geographical locations. The website aims to serve small, medium, and large businesses looking to promote their products or services online and increase their online visibility.
 
+## 1.3 Business Overview
+The website that sells paid advertising services provides a range of advertising options to help businesses promote their products or services. These options may include:
 
-Acronyms and Abbreviations:
-IMC – Integrated Marketing Communications
-ROI – Return on Investment
-QA – Quality Assurance
+Search engine marketing: This involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
+Social media advertising: This involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
+Display advertising: This involves creating banner ads that appear on websites or within mobile apps.
+Video advertising: This involves creating video ads that appear on websites or within mobile apps.
+The website may also offer additional services such as ad campaign management, ad optimization, and reporting.
 
-1. Introduction
-1.1 Business purpose
-This business aims to provide effective and reliable advertising services to clients.
+## 1.4 Definitions
+Paid advertising: Advertising that a business pays for in order to promote its products or services online.
+Search engine marketing: Advertising that involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
+Social media advertising: Advertising involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
+Display advertising: Advertising involves creating banner ads that appear on websites or within mobile apps.
+Ad campaign management: The process of creating, launching, and managing an advertising campaign.
+Ad optimization: The process of adjusting an advertising campaign to improve its performance.
+Reporting: The process of tracking and analyzing the performance of an advertising campaign.
 
-1.2 Business scope
-This business scope covers all aspects of advertising and marketing including media buying, campaign planning, creative services, and performance analysis.
+## 1.5 Major Stakeholders
+Business owners: The primary stakeholders of the website that sells paid advertising services are business owners who are looking to promote their products or services online.
+Advertisers: The website's advertisers are another important stakeholder group. These are the businesses that create ads and pay for advertising services.
+Ad agencies: Ad agencies may also be stakeholders in the website that sells paid advertising services. These agencies may help businesses create and manage their advertising campaigns.
+Users: The users of the website, including those who see the ads created by the website's advertisers, are another important stakeholder group.
 
-1.3 Business overview
-This business offers comprehensive advertising services to clients by providing a wide range of services from media buying to performance analysis. We provide a customized approach to our clients, taking into account their individual needs and budget.
+# 2. References 
+The following resources were used to create this GitHub documentation:
 
-1.4 Definitions
-The following terms are used throughout the document: 
-Advertising: The process of marketing a product or services to potential customers.
-Media Buying: The process of purchasing advertising space in various types of media, such as radio, television, print, and digital.
-Campaign Planning: The process of developing an advertising campaign that meets the goals and objectives of a client. 
-Creative Services: The process of developing creative assets such as advertisements, logos, and graphics.
-Performance Analysis: The process of measuring the effectiveness of an advertising campaign.
+# 3. Business management requirements
 
-1.5 Major stakeholders
-The major stakeholders in this business are the clients, the advertising agency, and the media outlets.
+## 3.1 Business environment
+In order to effectively manage the website that sells paid advertising services, the following business management requirements must be met:
 
-2. References
-References used in this document include the following:
-Advertising and Promotion: An Integrated Marketing Communications Perspective, 10th Edition by George E. Belch and Michael A. Belch
-Advertising Strategy: A Guide to Marketing Communication, 4th Edition by William M. Weilbacher
-The Advertising Process by John Philip Jones
+* Financial management: The website must have a clear financial plan and budget to ensure profitability and sustainability.
+* Marketing and sales: The website must have a strong marketing and sales strategy to attract and retain customers.
+Human resources: The website must have a team of skilled professionals who can effectively manage and optimize advertising campaigns.
+* Legal and regulatory compliance: The website must comply with all relevant laws and regulations related to advertising, data privacy, and consumer protection.
+* Technology infrastructure: The website must have a robust technology infrastructure to support advertising campaigns and ensure a seamless user experience.
 
-3. Business management requirements
-3.1 Business environment
-The business environment consists of external factors that can affect the success of the business, such as the economy, competition, government regulations, technology, and customer preferences.
+## 3.2 Mission, goals, and objectives
+Business Mission:
+Our mission is to provide high-quality paid advertising services to businesses of all sizes, helping them succeed in the digital world by increasing their online visibility and promoting their products or services to their target audience.
 
-3.2 Mission, goals, and objectives
-The mission of this business is to provide effective and reliable advertising services to clients. Our goals are to provide superior customer service and to maximize our client’s return on investment. Our objectives are to increase our client’s brand visibility, increase their sales, increase their market share, and create a positive brand image.
+Business Goals:
+* Deliver high-quality paid advertising services that meet or exceed customer expectations.
+* Build a strong and recognizable brand in the digital advertising industry.
+* Expand our customer base by reaching out to new businesses and industries.
+* Maintain a profitable business model that sustains growth and innovation.
 
-3.3 Business model
-This business model will focus on providing comprehensive advertising services to clients. We will offer various services, from media buying to performance analysis. We will also provide a customized approach to our clients, taking into account their individual needs and budget.
+Business Objectives:
+* Increase website traffic and leads by 30% within the next 12 months through effective search engine optimization and marketing efforts.
+* Achieve a customer satisfaction rating of at least 90% based on customer feedback surveys..
+* Establish partnerships with at least five industry leaders to expand our reach and credibility in the advertising industry within the next two years.
+* Increase revenue by 25% within the next three years through the acquisition of new customers and the expansion of existing services.
 
-3.4 Information environment
-We will provide clients with access to our information environment, which will include data on the performance of their campaigns, customer feedback, and other relevant information. We will also provide clients with access to our analytics, allowing them to track their campaigns' performance and make informed decisions.
+## 3.3 Business model
+Our business model is a subscription-based model where customers pay for our paid advertising services on a monthly basis. Our pricing plans are based on the level of service that customers require, such as the type and amount of advertising, level of customization, and customer support. We offer various subscription plans to cater to the different needs and budgets of our customers.
 
-4. Business operational requirements
-4.1 Business processes
-The business processes include media buying, campaign planning, creative services, and performance analysis. These processes will be carried out by a team of experienced professionals who have an in-depth understanding of the advertising industry.
+# 4. Business operational requirements
+To operate a website that sells paid advertising services, the following business operation requirements must be met:
 
-4.2 Business operational policies and rules
-Our policies and rules will be designed to ensure the quality of our services and the satisfaction of our clients. We will follow industry standards and best practices in all our operations.
+* Advertising campaign creation and management: The website must have a system in place for creating and managing advertising campaigns.
+* Ad targeting: The website must be able to target ads to specific audiences based on demographics, interests, and other criteria.
+* Ad optimization: The website must have a system in place for optimizing ad campaigns to improve performance and maximize return on investment.
+* Reporting and analytics: The website must be able to provide detailed reporting and analytics to track the performance of advertising campaigns and identify areas for improvement.
+* Customer support: The website must have a system in place for providing customer support to advertisers who need assistance with their campaigns.
 
-4.3 Business operational constraints
-Our operations will be subject to constraints such as budget, time, and resources. We will strive to make the most efficient use of our resources in order to maximize our client’s return on investment.
+# 5. Preliminary operational concept of the proposed system
 
-4.4 Business operational modes
-Our operations will be conducted in various modes, such as online, offline, and in-person. We will strive to provide our clients with the most efficient and convenient service possible. 
+## 5.1 Preliminary operational concept
+Our website will provide a user-friendly platform that enables businesses to create and manage their paid advertising campaigns. Customers will be able to select their preferred advertising channels, such as search engines or social media platforms, and customize their ad campaigns based on their target audience, budget, and goals.
 
-4.5 Business operational quality
-We will strive to achieve the highest possible quality in all our operations. Our quality assurance measures will include regular reviews, client feedback, and continuous improvement.
+Once customers have created their campaigns, our team of skilled professionals will manage and optimize the campaigns to ensure they deliver the desired results. Our team will use various tools and technologies, such as ad tracking and analytics software, to monitor campaign performance and make necessary adjustments to improve campaign effectiveness.
 
-4.6 Business structure
-Our business structure will be designed to ensure efficient and effective operations. We will have a team of experienced professionals to manage each process and ensure that our clients get the best service possible.
+To ensure a seamless experience for our customers, we will maintain a robust technology infrastructure that supports our advertising services. Our technology infrastructure will be designed to handle high volumes of traffic and data, ensuring that our platform is always accessible and responsive.
 
-5. Preliminary operational concept of the proposed system
-5.1 Preliminary operational concept
-The proposed system will enable us to provide comprehensive advertising services to our clients. It will allow us to manage our operations more efficiently and effectively. It will also enable us to track the performance of our client’s campaigns and make informed decisions.
+Overall, our preliminary operational concept is to provide high-quality paid advertising services that are easy to use, effective, and supported by a team of skilled professionals and a robust technology infrastructure. We aim to deliver measurable results and help businesses succeed in the digital world.
 
-5.2 Preliminary operational scenarios
-The proposed system will enable us to use various scenarios to manage our operations. Examples of scenarios include media buying, campaign planning, creative services, and performance analysis.
+# 6. Other preliminary life-cycle concepts
 
-6. Other preliminary life-cycle concepts
-6.1 Preliminary acquisition concept
-The acquisition concept will involve obtaining the necessary resources to develop the proposed system. These resources may include software, hardware, and personnel.
+## 6.1 Preliminary acquisition concept
+Our preliminary acquisition concept is to leverage online marketing channels, such as search engine advertising, social media advertising, and email marketing, to reach out to businesses of all sizes and industries. We will also use content marketing, such as blog posts and whitepapers, to demonstrate our expertise and attract potential customers.
 
-6.2 Preliminary deployment concept
-The deployment concept will involve deploying the system to the clients. This will involve testing and training the clients on the use of the system.
+## 6.2 Preliminary deployment concept
+Our preliminary deployment concept is to launch our paid advertising services through our website within the next three months. We will begin by offering a basic subscription plan that includes search engine and social media advertising, with the option to upgrade to more advanced plans that offer additional advertising channels and customization options.
 
-6.3 Preliminary support concept
-The support concept will involve providing ongoing support to our clients. This will involve providing technical assistance, troubleshooting, and updating the system as needed.
+## 6.3 Preliminary support concept
+Our support concept is centered around providing timely and effective assistance to our customers. We will offer various channels for customers to contact our support team, including phone, email, and chat. Our support team will be available during business hours and will strive to provide prompt and helpful responses to customer inquiries.
 
-6.4 Preliminary retirement concept
-The retirement concept will involve retiring the system after its useful life has ended. This will involve decommissioning the system, archiving the data, and providing the necessary documentation.
+## 6.4 Preliminary retirement concept
+Our preliminary retirement concept is to provide our employees with a comprehensive retirement plan that includes a mix of employer contributions and employee contributions to ensure financial security during their retirement years. We will work with a trusted financial institution to provide a retirement savings plan that offers competitive investment options and low fees.
 
-7. Project Constraints
-The project constraints will include budget, time, resources, and legal requirements. We will strive to make the most efficient use of these constraints in order to provide our clients with the best possible service.
+# 7. Project Constraints
+1. Budget constraints - The project budget is limited and we must work within this budget to ensure we deliver high-quality paid advertising services.
+2. Time constraints - The project must be completed within a specific timeframe to meet customer needs and ensure we remain competitive in the digital advertising industry.
+3. Resource constraints - The availability of resources, such as skilled professionals and technology infrastructure, may be limited, and we must manage these resources efficiently to deliver high-quality services.
+4. Regulatory constraints - We must comply with all relevant regulations and laws governing the advertising industry, such as data privacy and advertising standards, to ensure we operate legally and ethically.
+5. Technical constraints - The effectiveness of our advertising services may be limited by technical constraints, such as search engine algorithms or social media platform policies, and we must work within these constraints to deliver effective advertising campaigns.
+6. Market constraints - The success of our advertising services may be influenced by market factors, such as economic conditions or competition, and we must adapt to these constraints to remain competitive and meet customer needs.
 
-8. Appendix
-8.1 Acronyms and abbreviations
-The following acronyms and abbreviations are used throughout this document:
-IMC – Integrated Marketing Communications
-ROI – Return on Investment
-QA – Quality Assurance
+# 8. Appendix
+
+## 8.1 Acronyms and abbreviations
+* CPM: Cost per mille (cost per thousand impressions)
+* CPC: Cost per click
+* CPA: Cost per acquisition
+* Conversion rate: The percentage of website visitors who complete a desired action, such as making a purchase or filling out a form.
+* Impressions: The number of times an ad is displayed to a user.
+* Retargeting: A marketing strategy that targets users who have previously interacted with a website or ad.
+
+# Business elicitation questions
+- What is your current advertising budget and how do you allocate it?
+- What are your goals for advertising and marketing in the short term and long term?
+- What metrics do you use to measure the success of your advertising campaigns?
+- How do you currently handle advertising and marketing in-house?
+- What are the biggest challenges you face in managing and optimizing your advertising campaigns?
+- How do you currently manage customer data and ensure data privacy compliance?
