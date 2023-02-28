@@ -21,26 +21,27 @@ The website's services are available to businesses in various industries and geo
 ## 1.3 Business Overview
 The website that sells paid advertising services provides a range of advertising options to help businesses promote their products or services. These options may include:
 
-Search engine marketing: This involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
-Social media advertising: This involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
-Display advertising: This involves creating banner ads that appear on websites or within mobile apps.
-Video advertising: This involves creating video ads that appear on websites or within mobile apps.
+* Search engine marketing: This involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
+* Social media advertising: This involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
+* Display advertising: This involves creating banner ads that appear on websites or within mobile apps.
+* Video advertising: This involves creating video ads that appear on websites or within mobile apps.
+
 The website may also offer additional services such as ad campaign management, ad optimization, and reporting.
 
 ## 1.4 Definitions
-Paid advertising: Advertising that a business pays for in order to promote its products or services online.
-Search engine marketing: Advertising that involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
-Social media advertising: Advertising involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
-Display advertising: Advertising involves creating banner ads that appear on websites or within mobile apps.
-Ad campaign management: The process of creating, launching, and managing an advertising campaign.
-Ad optimization: The process of adjusting an advertising campaign to improve its performance.
-Reporting: The process of tracking and analyzing the performance of an advertising campaign.
+* Paid advertising: Advertising that a business pays for in order to promote its products or services online.
+* Search engine marketing: Advertising that involves creating ads that appear at the top of search engine results pages when users search for specific keywords or phrases.
+* Social media advertising: Advertising involves creating ads that appear on social media platforms such as Facebook, Twitter, and LinkedIn.
+* Display advertising: Advertising involves creating banner ads that appear on websites or within mobile apps.
+* Ad campaign management: The process of creating, launching, and managing an advertising campaign.
+* Ad optimization: The process of adjusting an advertising campaign to improve its performance.
+* Reporting: The process of tracking and analyzing the performance of an advertising campaign.
 
 ## 1.5 Major Stakeholders
-Business owners: The primary stakeholders of the website that sells paid advertising services are business owners who are looking to promote their products or services online.
-Advertisers: The website's advertisers are another important stakeholder group. These are the businesses that create ads and pay for advertising services.
-Ad agencies: Ad agencies may also be stakeholders in the website that sells paid advertising services. These agencies may help businesses create and manage their advertising campaigns.
-Users: The users of the website, including those who see the ads created by the website's advertisers, are another important stakeholder group.
+* Business owners: The primary stakeholders of the website that sells paid advertising services are business owners who are looking to promote their products or services online.
+* Advertisers: The website's advertisers are another important stakeholder group. These are the businesses that create ads and pay for advertising services.
+* Ad agencies: Ad agencies may also be stakeholders in the website that sells paid advertising services. These agencies may help businesses create and manage their advertising campaigns.
+* Users: The users of the website, including those who see the ads created by the website's advertisers, are another important stakeholder group.
 
 # 2. References 
 The following resources were used to create this GitHub documentation:
