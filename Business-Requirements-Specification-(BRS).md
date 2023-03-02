@@ -44,7 +44,7 @@ The platform also offers a range of features, including project management tools
 * Partners - Other companies or organizations that work with Prajix to provide additional resources or services to customers and developers.
 
 # 2. References 
-Wire Frame Figures ...
+Wire Frame Figures 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7
 
 # 3. Business management requirements
 
