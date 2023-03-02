@@ -11,6 +11,16 @@ This GitHub documentation is for "Prajix," a free desktop application designed t
 - "Software Requirements Engineering" by Richard H. Thayer and Merlin Dorfman
 - ISO/IEC/IEEE 15288:2015 Systems and software engineering
 
+# Contents
+1. Introduction
+2. References
+3. Business management requirements
+4. Business operational requirements
+5. Preliminary operational concept of the proposed system
+6. Other preliminary life-cycle concepts
+7. Project Constraints
+8. Appendix
+
 # Introduction
 
 ## 1.1 Business Purpose
