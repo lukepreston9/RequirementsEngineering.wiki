@@ -149,29 +149,36 @@ Prajix's preliminary retirement concept is to provide their employees with a com
 
 # Wire Frame
 
+
 Figure 1.1 - Sign up/Start a Project page – Allows users to start, join, or not create a project upon signing up. Also requires valid email and password and can also authenticate though Google
 
 <img width="797" alt="wireframe1" src="https://user-images.githubusercontent.com/73184402/222298161-58202550-9786-4d46-8928-3605034bdbfd.png">
+
 
 Figure 1.2 - Introduce your project page – Gives users the opportunity to title their project and incorporate their actual position within the project itself. You can also characterize your project with custom options
 
 <img width="804" alt="wireframe2" src="https://user-images.githubusercontent.com/73184402/222298300-58986343-0eab-4a8a-9496-423e4b0397da.png">
 
+
 Figure 1.3 - Describe your project page – Gives users the opportunity to upload any pictures they see correlate to their project, while also offering features to add the project description, goals, tasks, and deadlines
 
 <img width="805" alt="wireframe3" src="https://user-images.githubusercontent.com/73184402/222298376-7ffabee0-b7ba-41d3-a504-94629718f5d5.png">
+
 
 Figure 1.4 - Describe the skills your project needs page - This page is dedicated for the project owner to dictate the skills they need help with for their project via other project contributers
 
 <img width="809" alt="wireframe6" src="https://user-images.githubusercontent.com/73184402/222298762-1a0e1bdb-70df-4cb4-8e75-243903bb4ee1.png">
 
+
 Figure 1.5 - Project funding type page - This page allows the project owner to decide if their project will initiate in the crowdfunding space, needing additional funds and resources from the community to continue their project progress
 
 <img width="808" alt="wireframe7" src="https://user-images.githubusercontent.com/73184402/222298993-3f583422-f831-40c2-952e-b212e28e2276.png">
 
+
 Figure 1.6 - Preview page - This page gives the project owner a finalized preview of all their selected input towards their project
 
 <img width="730" alt="wireframe10" src="https://user-images.githubusercontent.com/73184402/222299167-1b3bee25-89d9-454e-b395-f49611358ba3.png">
+
 
 Figure 1.7 - Project Contributor invite page - Now that the project owners project is published, they will now be able to view project contributors with the selected skills needed for the project to help collaborate and join in on the idea
 
