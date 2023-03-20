@@ -72,3 +72,5 @@ In addition to the sources mentioned above, some other sources of requirements i
 * Risk Analysis: Conducting risk analysis can help identify potential risks and requirements related to risk management.
 
 * Collaboration: Collaboration between stakeholders can help identify requirements related to interoperability, integration, and data sharing.
+
+## User Characteristics Notes: https://github.com/lukepreston9/RequirementsEngineering/wiki/User-Characteristics 
